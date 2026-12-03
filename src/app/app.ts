@@ -1,4 +1,7 @@
 import { Component } from '@angular/core';
+import { MatButtonModule } from '@angular/material/button';
+import { MatToolbarModule } from '@angular/material/toolbar';
+import { MatChipsModule } from '@angular/material/chips';
 
 import {
   RouterOutlet,
@@ -11,7 +14,10 @@ import {
   imports: [
     RouterOutlet,
     RouterLink,
-    RouterLinkActive
+    RouterLinkActive,
+    MatButtonModule,
+    MatToolbarModule,
+    MatChipsModule
   ],
   templateUrl: './app.html',
   styleUrl: './app.css'

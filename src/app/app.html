@@ -1,31 +1,29 @@
-<header>
+<mat-toolbar>
 
   <h1>Backend-Based Task Manager</h1>
 
-  <nav>
+  <div class="spacer"></div>
 
-    <a
-      routerLink="/tasks"
-      routerLinkActive="active"
-    >
+  <mat-chip-listbox>
+
+    <a mat-chip-option
+       routerLink="/tasks"
+       routerLinkActive="active"
+       #rlat="routerLinkActive"
+       [selected]="rlat.isActive">
       Tasks
     </a>
 
-    <a
-      routerLink="/archive"
-      routerLinkActive="active"
-    >
+    <a mat-chip-option
+       routerLink="/archive"
+       routerLinkActive="active"
+       #rlaa="routerLinkActive"
+       [selected]="rlaa.isActive">
       Archive
     </a>
 
-  </nav>
+  </mat-chip-listbox>
 
-</header>
+</mat-toolbar>
 
-<div class="router-outlet">
-  <router-outlet></router-outlet>
-</div>
-
-<footer>
-  Miłosz Kustosz
-</footer>
+<router-outlet></router-outlet>

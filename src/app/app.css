@@ -1,21 +1,13 @@
-header {
-  background-color: #333980;
-  color: white;
-  padding: 20px;
+.spacer {
+  flex: 1 1 auto;
 }
 
-header h1 {
+mat-toolbar {
+  margin-bottom: 20px;
+}
+
+mat-toolbar h1 {
   margin: 0;
-  font-size: 30px;
-}
-
-.router-outlet {
-  padding: 25px;
-  min-height: 100px;
-}
-
-footer {
-  background-color: #008044;
-  color: white;
-  padding: 15px;
+  font-weight: 400;
+  font-size: 22px;
 }

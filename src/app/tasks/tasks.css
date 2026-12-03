@@ -9,69 +9,32 @@
   gap: 10px;
 }
 
-.task {
-  display: flex;
-  align-items: center;
-  border: 1px solid #777;
-  padding: 12px;
-  background-color: white;
-}
-
-.title {
-  flex: 1;
-}
-
-.deadline {
-  width: 140px;
-}
-
-.deadline span {
-  background-color: orange;
-  padding: 5px 8px;
-  border-radius: 6px;
-}
-
-.actions {
-  width: 60px;
-  text-align: right;
-}
-
 .new-task {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   flex-wrap: wrap;
   gap: 12px;
   margin-bottom: 20px;
 }
 
-.form-group {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+.new-task mat-form-field {
+  flex: 1;
+  min-width: 200px;
 }
 
-.form-control {
-  padding: 7px;
-  border: 1px solid #aaa;
-  border-radius: 4px;
+.new-task button {
+  margin-top: 8px;
 }
 
-button {
-  padding: 7px 12px;
-  cursor: pointer;
+.archive-actions {
+  margin-top: 10px;
 }
 
-button:disabled {
-  cursor: not-allowed;
-  opacity: 0.6;
-}
-
-.task.completed .title {
-  text-decoration: line-through;
-  color: #777;
-}
-
-.task.completed .deadline {
-  text-decoration: line-through;
+mat-card.completed {
   opacity: 0.5;
+}
+
+mat-card.completed mat-card-title,
+mat-card.completed mat-card-subtitle {
+  text-decoration: line-through;
 }

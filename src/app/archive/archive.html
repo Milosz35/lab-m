@@ -6,29 +6,38 @@
 
     @for (task of tasks; track task.id) {
 
-      <div class="task">
+      <mat-card>
 
-        <div class="title">
-          {{ task.title }}
-        </div>
-
-        <div class="deadline">
+        <mat-card-header>
 
           @if (task.deadline) {
-            <span>{{ task.deadline }}</span>
+
+            <mat-card-subtitle>
+              {{ task.deadline | date: 'yyyy-MM-dd' }}
+            </mat-card-subtitle>
+
           }
 
-        </div>
+          <mat-card-title>
+            {{ task.title }}
+          </mat-card-title>
 
-        <div class="actions">
+        </mat-card-header>
 
-          <button (click)="delete(task)">
-            Delete
+        <mat-card-actions align="end">
+
+          <button
+            matIconButton
+            type="button"
+            (click)="delete(task)"
+            aria-label="Delete task"
+          >
+            <mat-icon>delete</mat-icon>
           </button>
 
-        </div>
+        </mat-card-actions>
 
-      </div>
+      </mat-card>
 
     }
 
