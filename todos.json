@@ -1,0 +1,26 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Hello World",
+      "deadline": "1900-01-01",
+      "completed": true,
+      "archived": false
+    },
+    {
+      "id": "2",
+      "title": "Hello Again World",
+      "deadline": "2000-01-01",
+      "completed": true,
+      "archived": true
+    },
+    {
+      "title": "Zadanie 2",
+      "deadline": "2026-12-10",
+      "completed": false,
+      "archived": false,
+      "id": "_Xig-m-TVLc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
